@@ -1340,7 +1340,7 @@
                   ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
                   ///////////////////////////////////////////////////COMUNICAÇÃO COM GAS//////////////////////////////////////////////////////
                   ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-                    // const urlDoScript = "https://script.google.com/macros/s/AKfycbwzGLTVojV7yiFZP5PQi9BQ0jl141aIxqVR_n7aQRXqrU1SeQOkvOAeGHFQT6jY1AxjyQ/exec";
+                    // const urlDoScript = "https://script.google.com/macros/s/AKfycbz1wdORC6J6lNCRqcgIi7ObUxD5CWXTNPDzP46xB2Q0HZ5zX9emAzQ5GGqFSwd5akzbWw/exec";
                   const MAX_TENTATIVAS = 5; var usarLinkReserva; //tentativas de reenvio em caso de falha
 
 
@@ -1427,8 +1427,8 @@
                   
                                 
                       const teste = (location.search.slice(1) == "teste") || usarLinkReserva, 
-                            back = (teste)?"https://script.google.com/macros/s/AKfycbwzGLTVojV7yiFZP5PQi9BQ0jl141aIxqVR_n7aQRXqrU1SeQOkvOAeGHFQT6jY1AxjyQ/exec":
-                                          "https://script.google.com/macros/s/AKfycbwzGLTVojV7yiFZP5PQi9BQ0jl141aIxqVR_n7aQRXqrU1SeQOkvOAeGHFQT6jY1AxjyQ/exec";
+                            back = (teste)?"https://script.google.com/macros/s/AKfycbz1wdORC6J6lNCRqcgIi7ObUxD5CWXTNPDzP46xB2Q0HZ5zX9emAzQ5GGqFSwd5akzbWw/exec":
+                                          "https://script.google.com/macros/s/AKfycbz1wdORC6J6lNCRqcgIi7ObUxD5CWXTNPDzP46xB2Q0HZ5zX9emAzQ5GGqFSwd5akzbWw/exec";
                                 // Para evitar problemas de cache limpando ele
                       //Tava dando erro, eu acho //
                       const urlComCacheBust = back + '?timestamp=' + new Date().getTime();
